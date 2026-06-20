@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="b08a7239-348d-484f-a630-a5b2414f374f" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/development/practicecode.py" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="DjangoConsoleOptions" custom-start-script="import sys; print('Python %s on %s' % (sys.version, sys.platform))&#10;import django; print('Django %s' % django.get_version())&#10;sys.path.extend([WORKING_DIR_AND_PYTHON_PATHS])&#10;if 'setup' in dir(django): django.setup()&#10;import django_manage_shell; django_manage_shell.run(PROJECT_ROOT)">
+    <option name="myCustomStartScript" value="import sys; print('Python %s on %s' % (sys.version, sys.platform))&#10;import django; print('Django %s' % django.get_version())&#10;sys.path.extend([WORKING_DIR_AND_PYTHON_PATHS])&#10;if 'setup' in dir(django): django.setup()&#10;import django_manage_shell; django_manage_shell.run(PROJECT_ROOT)" />
+  </component>
+  <component name="ExportToHTMLSettings">
+    <option name="printScope" value="1" />
+    <option name="OPEN_IN_BROWSER" value="true" />
+    <option name="OUTPUT_DIRECTORY" value="$PROJECT_DIR$" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GithubDefaultAccount">
+    <option name="defaultAccountId" value="c4a51baa-8339-4a7c-876f-becd22e17e1f" />
+  </component>
+  <component name="ProjectId" id="30MvfQd3LqGXAzvgOhAKMN2f1KW" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;WebServerToolWindowFactoryState&quot;: &quot;false&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/pythoncode/fuelhub&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;org.jetbrains.plugins.github.ui.GithubSettingsConfigurable&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\pythoncode\tutorgen\development\static" />
+      <recent name="C:\pythoncode\tutorgen\templates" />
+      <recent name="C:\pythoncode\tutorgen\templates\tutorgen" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\pythoncode\tutorgen\templates" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Django Server.tutorgen">
+    <configuration name="Test: " type="DjangoTestsConfigurationType" temporary="true">
+      <module name="tutorgen" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="TARGET" value="" />
+      <option name="SETTINGS_FILE" value="" />
+      <option name="CUSTOM_SETTINGS" value="false" />
+      <option name="USE_OPTIONS" value="false" />
+      <option name="OPTIONS" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="tutorgen" type="Python.DjangoServer" factoryName="Django server">
+      <module name="tutorgen" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+        <env name="DJANGO_SETTINGS_MODULE" value="tutorgen.settings" />
+      </envs>
+      <option name="SDK_HOME" value="C:\pythoncode\tutorgen\venv\Scripts\python.exe" />
+      <option name="SDK_NAME" value="Python 3.10 (venv) (6)" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="launchJavascriptDebuger" value="false" />
+      <option name="port" value="8000" />
+      <option name="host" value="" />
+      <option name="additionalOptions" value="" />
+      <option name="browserUrl" value="http://127.0.0.1:8000/" />
+      <option name="runTestServer" value="false" />
+      <option name="runNoReload" value="false" />
+      <option name="useCustomRunCommand" value="false" />
+      <option name="customRunCommand" value="" />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Django tests.Test: " />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="b08a7239-348d-484f-a630-a5b2414f374f" name="Changes" comment="" />
+      <created>1753450358941</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1753450358941</updated>
+      <workItem from="1753450403585" duration="3072000" />
+      <workItem from="1753513447964" duration="10000" />
+      <workItem from="1753528742647" duration="52000" />
+      <workItem from="1753533771262" duration="200000" />
+      <workItem from="1753534208079" duration="52000" />
+      <workItem from="1753534325003" duration="921000" />
+      <workItem from="1753592253673" duration="1026000" />
+      <workItem from="1753604008738" duration="955000" />
+      <workItem from="1753638629822" duration="1609000" />
+      <workItem from="1753640339064" duration="716000" />
+      <workItem from="1753683013133" duration="934000" />
+      <workItem from="1753703613463" duration="124000" />
+      <workItem from="1753706987653" duration="2220000" />
+      <workItem from="1753709236343" duration="5395000" />
+      <workItem from="1753726363057" duration="2221000" />
+      <workItem from="1753729584491" duration="4761000" />
+      <workItem from="1753777319821" duration="626000" />
+      <workItem from="1753789777663" duration="2296000" />
+      <workItem from="1753794625693" duration="1577000" />
+      <workItem from="1753809187505" duration="8528000" />
+      <workItem from="1753862036533" duration="2232000" />
+      <workItem from="1753870450804" duration="248000" />
+      <workItem from="1753870853073" duration="1348000" />
+      <workItem from="1753876354883" duration="5368000" />
+      <workItem from="1753897043138" duration="1748000" />
+      <workItem from="1753965665981" duration="4937000" />
+      <workItem from="1753972963736" duration="1558000" />
+      <workItem from="1753979599650" duration="4209000" />
+      <workItem from="1754029622049" duration="1985000" />
+      <workItem from="1754042394788" duration="206000" />
+      <workItem from="1754043519425" duration="280000" />
+      <workItem from="1754049139249" duration="5098000" />
+      <workItem from="1754058715342" duration="1414000" />
+      <workItem from="1754067245118" duration="706000" />
+      <workItem from="1754122418750" duration="1543000" />
+      <workItem from="1754128460457" duration="4594000" />
+      <workItem from="1754135413836" duration="9736000" />
+      <workItem from="1754395327973" duration="1472000" />
+      <workItem from="1754397386572" duration="4444000" />
+      <workItem from="1754401926884" duration="1708000" />
+      <workItem from="1754480953635" duration="7035000" />
+      <workItem from="1754571656516" duration="953000" />
+      <workItem from="1754573097153" duration="1214000" />
+      <workItem from="1754588699918" duration="1184000" />
+      <workItem from="1754635984149" duration="1609000" />
+      <workItem from="1754664377366" duration="638000" />
+      <workItem from="1754805678775" duration="3250000" />
+      <workItem from="1754893653850" duration="554000" />
+      <workItem from="1754896746462" duration="742000" />
+      <workItem from="1754898445370" duration="724000" />
+      <workItem from="1754913767470" duration="10133000" />
+      <workItem from="1754979787916" duration="20000" />
+      <workItem from="1754996842308" duration="4045000" />
+      <workItem from="1755075394815" duration="689000" />
+      <workItem from="1755083199938" duration="348000" />
+      <workItem from="1755089383191" duration="3091000" />
+      <workItem from="1755107119076" duration="2899000" />
+      <workItem from="1755148877676" duration="975000" />
+      <workItem from="1755168029767" duration="2150000" />
+      <workItem from="1755172128628" duration="464000" />
+      <workItem from="1755175601911" duration="24000" />
+      <workItem from="1755176092599" duration="2408000" />
+      <workItem from="1755196812844" duration="216000" />
+      <workItem from="1755250434308" duration="1364000" />
+      <workItem from="1755254235623" duration="423000" />
+      <workItem from="1755264377643" duration="1469000" />
+      <workItem from="1755327042396" duration="32000" />
+      <workItem from="1755347173451" duration="6065000" />
+      <workItem from="1755355668940" duration="502000" />
+      <workItem from="1755364618490" duration="3444000" />
+      <workItem from="1755409919319" duration="3363000" />
+      <workItem from="1755414883277" duration="5958000" />
+      <workItem from="1755426459204" duration="1853000" />
+      <workItem from="1755428338051" duration="3302000" />
+      <workItem from="1755489881849" duration="15871000" />
+      <workItem from="1755512168242" duration="592000" />
+      <workItem from="1755514810925" duration="33000" />
+      <workItem from="1755517943722" duration="479000" />
+      <workItem from="1755521533290" duration="3309000" />
+      <workItem from="1755576582191" duration="30000" />
+      <workItem from="1755585929283" duration="1511000" />
+      <workItem from="1755592481646" duration="2105000" />
+      <workItem from="1755604374958" duration="3503000" />
+      <workItem from="1755609897716" duration="531000" />
+      <workItem from="1755668719113" duration="87000" />
+      <workItem from="1755668830478" duration="129000" />
+      <workItem from="1755672460228" duration="125000" />
+      <workItem from="1755759889838" duration="1088000" />
+      <workItem from="1755836413915" duration="159000" />
+      <workItem from="1755928163389" duration="2295000" />
+      <workItem from="1755949392116" duration="738000" />
+      <workItem from="1755950814093" duration="52000" />
+      <workItem from="1756018279254" duration="1289000" />
+      <workItem from="1756021676909" duration="1036000" />
+      <workItem from="1756204524191" duration="1369000" />
+      <workItem from="1756296554794" duration="731000" />
+      <workItem from="1756300952514" duration="298000" />
+      <workItem from="1756377909876" duration="14000" />
+      <workItem from="1756542625047" duration="1136000" />
+      <workItem from="1756712021603" duration="1033000" />
+      <workItem from="1756717156956" duration="88000" />
+      <workItem from="1756717778506" duration="2411000" />
+      <workItem from="1758539309372" duration="121000" />
+      <workItem from="1760101396062" duration="205000" />
+      <workItem from="1761312254834" duration="398000" />
+      <workItem from="1761314533504" duration="612000" />
+      <workItem from="1761394629934" duration="611000" />
+      <workItem from="1761398707802" duration="450000" />
+      <workItem from="1761743955809" duration="1897000" />
+      <workItem from="1761894440849" duration="1046000" />
+      <workItem from="1762451377903" duration="642000" />
+      <workItem from="1762498195144" duration="6000" />
+      <workItem from="1762500062293" duration="802000" />
+      <workItem from="1762775140955" duration="861000" />
+      <workItem from="1762778078113" duration="207000" />
+      <workItem from="1762778772688" duration="236000" />
+      <workItem from="1764233819664" duration="216000" />
+      <workItem from="1768195864383" duration="4000" />
+      <workItem from="1769497937300" duration="765000" />
+      <workItem from="1769499613785" duration="1073000" />
+      <workItem from="1769507961725" duration="1290000" />
+      <workItem from="1769531156624" duration="1660000" />
+      <workItem from="1769581672207" duration="1475000" />
+      <workItem from="1769959749278" duration="487000" />
+      <workItem from="1772261082395" duration="139000" />
+      <workItem from="1774699005617" duration="240000" />
+      <workItem from="1775577396339" duration="917000" />
+      <workItem from="1778478001342" duration="122000" />
+      <workItem from="1780380214061" duration="744000" />
+      <workItem from="1780383816510" duration="17000" />
+      <workItem from="1780392655615" duration="1654000" />
+      <workItem from="1780401772686" duration="40000" />
+      <workItem from="1780574002947" duration="47000" />
+      <workItem from="1781268378823" duration="397000" />
+      <workItem from="1781414461379" duration="3785000" />
+      <workItem from="1781425982991" duration="287000" />
+      <workItem from="1781427267406" duration="310000" />
+      <workItem from="1781445253125" duration="1438000" />
+      <workItem from="1781936332841" duration="768000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/tutorgen$views.coverage" NAME="views Coverage Results" MODIFIED="1753683323654" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/development" />
+    <SUITE FILE_PATH="coverage/tutorgen$Test__.coverage" NAME="Test:  Coverage Results" MODIFIED="1778478085961" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="" />
+    <SUITE FILE_PATH="coverage/tutorgen$urls.coverage" NAME="urls Coverage Results" MODIFIED="1753683333749" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/tutorgen" />
+    <SUITE FILE_PATH="coverage/tutorgen$crypto.coverage" NAME="crypto Coverage Results" MODIFIED="1769507996784" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/templates" />
+  </component>
+</project>
